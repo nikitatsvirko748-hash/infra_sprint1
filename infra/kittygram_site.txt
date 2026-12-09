@@ -1,0 +1,5 @@
+IP: 84.201.159.236; 
+name_taski: https://mytesthost.hopto.org; 
+name_kittygram: https://kittygramwork.hopto.org; 
+login: ubuntu;
+password: Malinovka7;
